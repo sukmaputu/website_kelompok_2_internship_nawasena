@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Website Nawasena Kelompok 2 </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="icon" type="image/x-icon" href="img/nawa(1).ico">
+</head>
+<body class="bg-gray-100">
+
+  <nav class="bg-white shadow-md fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-16 items-center">
+      
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="img/logo nawa.png" alt="Logo Nawasena" class="w-8 h-8 object-contain">
+        <a href="#" class="text-2xl font-bold text-[#C60D15]">Nawasena</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-8 items-center">
+        <a href="index.html" class="text-gray-700 hover:text-blue-600">Beranda</a>
+        <a href="achievemnt.html" class="text-gray-700 hover:text-blue-600">Achievement</a>
+        <a href="ship.html" class="text-gray-700 hover:text-blue-600">Our Ship</a>
+        <a href="contact.html" class="text-gray-700 hover:text-blue-600">Contact Us</a>
+      </div>
+
+      <!-- Mobile Button -->
+      <div class="md:hidden flex items-center">
+        <button id="menu-btn" class="text-gray-700 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="menu" class="hidden md:hidden w-full bg-white shadow-md flex flex-col px-4 py-2">
+      <a href="index.html" class="py-2 text-gray-700 hover:text-[#C60D15] border-b border-gray-200">Beranda</a>
+      <a href="achievemnt.html" class="py-2 text-gray-700 hover:text-[#C60D15] border-b border-gray-200">Achievement</a>
+      <a href="ship.html" class="py-2 text-gray-700 hover:text-[#C60D15] border-b border-gray-200">Our Ship</a>
+      <a href="contact.html" class="py-2 text-gray-700 hover:text-[#C60D15]">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Jumbotron -->
+  <section class="relative w-full h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('img/background.jpg');">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center px-6 md:px-12">
+            <h1 class="text-3xl md:text-5xl font-bold text-white leading-snug drop-shadow-lg">
+            Tim Riset Kapal ITS Nawasena
+            </h1>
+            <p class="mt-4 text-sm md:text-lg text-gray-200 max-w-2xl mx-auto leading-relaxed">
+            Berfokus pada inovasi arsitektur kapal, mewakili ITS dalam kompetisi riset dan desain kapal tingkat nasional maupun internasional.
+            </p>
+            <div class="mt-6">
+            <a href="https://www.nawasenaitsteam.com/" class="px-6 py-3 bg-[#C60D15] hover:bg-red-700 text-white rounded-xl font-medium shadow-lg transition">
+                Pelajari Lebih Lanjut
+            </a>
+            </div>
+        </div>
+    </section>
+
+
+  <!-- Nawasena -->
+    <section class="bg-[#C60D15] w-full">
+        <div class="container mx-auto px-20 py-20 flex flex-col md:flex-row items-center gap-8">
+            
+            <!-- Teks -->
+            <div class="flex-1 text-center md:text-left   md:mt-10">
+                <h2 class="text-xl md:text-2xl text-justify md:text-justify font-semibold text-white leading-relaxed pr-10 mx-auto">
+                    Sebuah tim berbasis mahasiswa di bidang teknik perkapalan yang berfokus pada inovasi 
+                    dalam arsitektur kapal, mewakili ITS dalam kompetisi riset dan desain kapal tingkat 
+                    nasional maupun internasional.
+                </h2>
+            </div>
+
+
+            <!-- Gambar -->
+            <div class="flex-1 flex justify-center  md:mt-10">
+            <img src="img/jumbotron.png" alt="Jumbotron Nawasena" class="max-w-full h-auto rounded-xl shadow-lg">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Sponsor -->
+     <section class="w-full py-8">
+        <div class="container mx-auto text-center">
+            <!-- Judul -->
+            <h1 class="text-[#0E92A1] text-4xl font-bold mb-6">Supported By</h1>
+            
+            <!-- Wrapper -->
+            <div class="overflow-hidden relative">
+            <div class="flex items-center gap-12 animate-scroll">
+                <img src="img/emas.png" alt="Emas" class="h-16 object-contain">
+                <img src="img/meratus.png" alt="Meratus" class="h-16 object-contain">
+                <img src="img/samudra.png" alt="Samudra" class="h-16 object-contain">
+                <img src="img/bki.png" alt="BKI" class="h-16 object-contain">
+                <img src="img/turbo_tech.png" alt="Turbo Tech" class="h-16 object-contain">
+                
+                <!-- duplikasi untuk loop animasi -->
+                <img src="img/emas.png" alt="Emas" class="h-16 object-contain">
+                <img src="img/meratus.png" alt="Meratus" class="h-16 object-contain">
+                <img src="img/samudra.png" alt="Samudra" class="h-16 object-contain">
+                <img src="img/bki.png" alt="BKI" class="h-16 object-contain">
+                <img src="img/turbo_tech.png" alt="Turbo Tech" class="h-16 object-contain">
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Penugasan -->
+    <section class="w-full mt-20 mb-20">
+      <div class="container mx-auto">
+      <h1 class="text-center text-4xl font-semibold text-[#C60D15]">Our Assignment</h1>
+      <!-- Kartu -->
+      <div class="flex flex-wrap gap-20 justify-center mt-10">
+        <!-- Card 1 -->
+        <div class="w-full sm:w-1/2 md:w-1/3 bg-white rounded-lg shadow-md overflow-hidden">
+          <div class="flex flex-col md:flex-row">
+            <!-- Gambar -->
+            <div class="md:w-1/3">
+              <img src="img/IA.jpg" alt="..." class="w-full h-full object-cover rounded-t-lg md:rounded-none md:rounded-l-lg">
+            </div>
+
+            <!-- Konten -->
+            <div class="md:w-2/3 p-4 flex flex-col">
+              <h5 class="text-xl font-semibold mb-2">Internal and Administration</h5>
+              
+              <!-- Tombol compact -->
+              <div class="mt-2 self-start">
+                <a href="https://www.canva.com/design/DAG0twDBnZM/2EmxXCrcRMKON2pK0L7EEg/edit?utm_content=DAG0twDBnZM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="px-3 py-1 text-l text-white bg-[#C60D15] rounded-md hover:bg-red-700 transition">
+                  Click Here
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+
+
+        <!-- Card 2 -->
+        <div class="w-full sm:w-1/2 md:w-1/3 bg-white rounded-lg shadow-md overflow-hidden">
+          <div class="flex flex-col md:flex-row">
+            <!-- Gambar -->
+            <div class="md:w-1/3">
+              <img src="img/PR.jpg" alt="..." class="w-full h-full object-cover rounded-t-lg md:rounded-none md:rounded-l-lg">
+            </div>
+
+            <!-- Konten -->
+            <div class="md:w-2/3 p-4 flex flex-col justify-between">
+              <div>
+                <h5 class="text-xl font-semibold mb-2">Public Relation</h5>
+              </div>
+               <!-- Tombol compact -->
+              <div class="mt-2 self-start">
+                <a href="https://www.canva.com/design/DAG0st7blGE/wp4VFIFy9CkGbPT-3bv4GQ/edit?utm_content=DAG0st7blGE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="px-3 py-1 text-l text-white bg-[#C60D15] rounded-md hover:bg-red-700 transition">
+                  Click Here
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu -->
+      <div class="flex flex-wrap gap-20 justify-center mt-10">
+        <!-- Card 1 -->
+        <div class="w-full sm:w-1/2 md:w-1/3 bg-white rounded-lg shadow-md overflow-hidden">
+          <div class="flex flex-col md:flex-row">
+            <!-- Gambar -->
+            <div class="md:w-1/3">
+              <img src="img/sponsor.webp" alt="..." class="w-full h-full object-cover rounded-t-lg md:rounded-none md:rounded-l-lg">
+            </div>
+
+            <!-- Konten -->
+            <div class="md:w-2/3 p-4 flex flex-col">
+              <h5 class="text-xl font-semibold mb-2">Sponsorship & Finance</h5>
+              
+              <!-- Tombol compact -->
+              <div class="mt-2 self-start">
+                <a href="https://www.canva.com/design/DAG0st7blGE/wp4VFIFy9CkGbPT-3bv4GQ/edit?utm_content=DAG0st7blGE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="px-3 py-1 text-l text-white bg-[#C60D15] rounded-md hover:bg-red-700 transition">
+                  Click Here
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+
+
+        <!-- Card 2 -->
+        <div class="w-full sm:w-1/2 md:w-1/3 bg-white rounded-lg shadow-md overflow-hidden">
+          <div class="flex flex-col md:flex-row">
+            <!-- Gambar -->
+            <div class="md:w-1/3">
+              <img src="img/credes.jpg" alt="..." class="w-full h-full object-cover rounded-t-lg md:rounded-none md:rounded-l-lg">
+            </div>
+
+            <!-- Konten -->
+            <div class="md:w-2/3 p-4 flex flex-col justify-between">
+              <div>
+                <h5 class="text-xl font-semibold mb-2">Creative Design</h5>
+              </div>
+               <!-- Tombol compact -->
+              <div class="mt-2 self-start">
+                <a href="https://www.figma.com/design/FXF8eo8uJMH2Mc97feMijQ/feed-IG?node-id=0-1&t=krTg4fiCTmk5Ukmd-1" target="_blank" class="px-3 py-1 text-l text-white bg-[#C60D15] rounded-md hover:bg-red-700 transition">
+                  Click Here
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      </div>
+    </section>
+
+
+
+
+
+    <footer class="bg-[#0D1F2D] text-gray-300 py-12">
+      <div class="container mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between gap-8">
+        
+        <!-- About -->
+        <div class="md:w-1/3">
+          <h5 class="text-white text-lg font-semibold mb-4">Tim Riset Kapal ITS Nawasena</h5>
+          <p class="text-gray-400 text-sm">
+            Berfokus pada inovasi arsitektur kapal, mewakili ITS dalam kompetisi riset dan desain kapal tingkat nasional maupun internasional.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="md:w-1/3">
+          <h5 class="text-white text-lg font-semibold mb-4">Navigasi</h5>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition">Tentang</a></li>
+            <li><a href="#projects" class="hover:text-white transition">Proyek</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="md:w-1/3">
+          <h5 class="text-white text-lg font-semibold mb-4">Sosial Media</h5>
+          <div class="flex flex-col space-y-2">
+            <a href="#" class="flex items-center space-x-2 text-gray-400 hover:text-white transition">
+              <i data-feather="instagram" class="w-5 h-5"></i>
+              <span class="text-sm">nawasena_its</span>
+            </a>
+
+            <a href="#" class="flex items-center space-x-2 text-gray-400 hover:text-white transition">
+              <i data-feather="linkedin" class="w-5 h-5"></i>
+              <span class="text-sm">nawasena_its</span>
+            </a>
+
+            <a href="#" class="flex items-center space-x-2 text-gray-400 hover:text-white transition">
+              <i data-feather="mail" class="w-5 h-5"></i>
+              <span class="text-sm">nawasenaits@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-10 text-center text-gray-500 text-sm">
+        &copy; 2025 Tim Riset Kapal ITS Nawasena. All rights reserved.
+      </div>
+    </footer>
+
+    <!-- Loading Screen -->
+      <div id="loading" class="fixed inset-0 bg-[#C60D15] flex flex-col items-center justify-center z-50">
+        <!-- Spinner -->
+        <div class="w-16 h-16 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
+        <!-- Text -->
+        <p class="mt-6 text-white text-xl font-semibold animate-pulse">Loading Nawasena...</p>
+      </div>
+
+      <!-- Script to Hide Loading -->
+      <script>
+        window.addEventListener("load", () => {
+          const loading = document.getElementById("loading");
+          setTimeout(() => {
+            loading.style.opacity = "0";
+            loading.style.transition = "opacity 0.5s ease";
+            setTimeout(() => loading.style.display = "none", 500);
+          }, 1000); // loading minimal 1 detik biar smooth
+        });
+      </script>
+
+
+
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+  <script>
+      feather.replace();
+  </script>
+
+</body>
+</html>
